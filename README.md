@@ -42,3 +42,6 @@ Use CountScape as a versatile tally counter, clicker, or event tracker for:
 ## License
 
 Free for personal, non-commercial use.
+
+<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/1a2696ca-8cb2-4763-b7e5-43fbf2fa7e8b" />
+
