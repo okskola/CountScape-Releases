@@ -4,6 +4,9 @@
 
 CountScape is a fast, lightweight tally counter and habit tracker for Android. Whether you need a simple click counter for daily events or a detailed log to track frequency over time, CountScape keeps all your counters organized in one distraction-free place.
 
+
+<img width="512" height="250" alt="image" src="https://github.com/user-attachments/assets/1a2696ca-8cb2-4763-b7e5-43fbf2fa7e8b" />
+
 ---
 
 ## Use Cases
@@ -43,5 +46,5 @@ Use CountScape as a versatile tally counter, clicker, or event tracker for:
 
 Free for personal, non-commercial use.
 
-<img width="1024" height="500" alt="image" src="https://github.com/user-attachments/assets/1a2696ca-8cb2-4763-b7e5-43fbf2fa7e8b" />
+<img width="400" height="259" alt="image" src="https://github.com/user-attachments/assets/60066c6a-0e6d-459d-86ca-09d09afe37ce" />
 
